@@ -3,47 +3,77 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MAGIC MUSIC - Klez$</title>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+<title>MAGIC MUSIC - Luanda</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{
-  height:100vh;
-  font-family:'Poppins',sans-serif;
-  color:white;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  text-align:center;
-  background: linear-gradient(rgba(0,0,0,0.55), rgba(80,0,120,0.65)), url('https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?q=80&w=1200&auto=format&fit=crop');
-  background-size:cover;
-  background-position:center;
-  padding:20px;
+body{font-family:'Poppins',sans-serif;background:#0b0014;color:white}
+.hero{
+  min-height:100vh;
+  display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;
+  background:linear-gradient(rgba(0,0,0,.45),rgba(80,0,120,.75)),url('https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?q=80&w=1200&auto=format&fit=crop');
+  background-size:cover;background-position:center;
 }
-h1{
-  font-family:'Bebas Neue', sans-serif;
-  font-size:92px;
-  line-height:0.9;
-  letter-spacing:4px;
-  background: linear-gradient(90deg,#FFD700,#FF2E9A,#A855F7);
-  -webkit-background-clip:text;
-  -webkit-text-fill-color:transparent;
-  text-shadow:0 10px 40px rgba(0,0,0,0.5);
-}
-h2{font-size:26px;margin:10px 0 5px}
-p{opacity:0.9;margin-bottom:25px}
-.btn{display:inline-block;padding:14px 28px;border-radius:50px;font-weight:700;text-decoration:none;margin:5px}
-.amarelo{background:#FFD700;color:black}
-.branco{background:white;color:black}
+h1{font-family:'Bebas Neue',sans-serif;font-size:105px;line-height:.85;letter-spacing:3px;background:linear-gradient(90deg,#FFD700,#FF2E9A,#A855F7);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.bio{max-width:650px;margin:30px auto 0;font-size:18px;line-height:1.6;background:rgba(0,0,0,.55);padding:20px;border-radius:20px;border:1px solid rgba(255,215,0,.4)}
+.bio b{color:#FFD700}
+.section{padding:40px 18px;max-width:900px;margin:auto}
+.section h2{font-family:'Bebas Neue',sans-serif;font-size:52px;text-align:center;letter-spacing:2px;color:#FFD700}
+.section p.sub{text-align:center;opacity:.8;margin-bottom:25px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.card{border-radius:20px;overflow:hidden;background:#1a0b2e;border:1px solid rgba(255,255,255,.12)}
+.card img{width:100%;height:150px;object-fit:cover;display:block}
+.card div{padding:14px}
+.card h3{font-size:19px;color:#FFD700}
+.card p{font-size:13px;opacity:.85;margin-top:4px}
+.cta{text-align:center;padding:10px 20px 50px}
+.cta a{display:inline-block;background:#FFD700;color:black;padding:15px 30px;border-radius:50px;font-weight:800;text-decoration:none}
+footer{text-align:center;padding:20px;opacity:.6;font-size:13px}
+@media(max-width:500px){h1{font-size:80px}.grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
+
+<div class="hero">
 <div>
-  <h1>MAGIC<br>MUSIC</h1>
-  <h2>Klez$ - Près De Moi</h2>
-  <p>Lançamento oficial: 21 Dezembro 2026 • Luanda, Angola</p>
-  <a class="btn amarelo" href="#">▶ OUVIR AGORA</a>
-  <a class="btn branco" href="#">TikTok</a>
+<h1>MAGIC<br>MUSIC</h1>
+<div class="bio">
+<b>A magia nasce em Luanda. ✨</b><br><br>
+Somos a nova geração da música angolana. Aqui não fazemos só música, criamos <b>sentimento, história e magia</b> que atravessa fronteiras.<br><br>
+Do estúdio para o mundo. 🇦🇴🌍
 </div>
+</div>
+</div>
+
+<div class="section">
+<h2>NOSSOS SERVIÇOS</h2>
+<p class="sub">Tudo o que o teu talento precisa, num só lugar.</p>
+<div class="grid">
+
+<div class="card"><img src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?q=80&w=800&auto=format&fit=crop"><div><h3>🎤 Gravação</h3><p>Grava a tua voz com qualidade profissional, em estúdio equipado.</p></div></div>
+
+<div class="card"><img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?q=80&w=800&auto=format&fit=crop"><div><h3>🎚️ Mixagem</h3><p>Deixamos a tua música limpa, forte e pronta para tocar em todo lado.</p></div></div>
+
+<div class="card"><img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?q=80&w=800&auto=format&fit=crop"><div><h3>🎭 Direcção Artística</h3><p>Ajudamos a construir a tua imagem, estilo e identidade de artista.</p></div></div>
+
+<div class="card"><img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=800&auto=format&fit=crop"><div><h3>✍️ Composição</h3><p>Criamos letras e melodias que ficam na cabeça das pessoas.</p></div></div>
+
+<div class="card"><img src="https://images.unsplash.com/photo-1571330735066-03aaa9429d89?q=80&w=800&auto=format&fit=crop"><div><h3>🔊 Masterização</h3><p>O toque final para a tua música soar igual às grandes do Spotify.</p></div></div>
+
+<div class="card"><img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=800&auto=format&fit=crop"><div><h3>🚀 Lançamento</h3><p>Distribuímos no Spotify, Apple Music, YouTube, Deezer e TikTok.</p></div></div>
+
+<div class="card"><img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?q=80&w=800&auto=format&fit=crop"><div><h3>🎨 Edição de Capa</h3><p>Capas chamativas que fazem as pessoas clicarem na tua música.</p></div></div>
+
+<div class="card"><img src="https://images.unsplash.com/photo-1520523839897-bd0b52f945a0?q=80&w=800&auto=format&fit=crop"><div><h3>✨ E Muito Mais!</h3><p>Beats, clipes, marketing e gestão de carreira. Fala connosco!</p></div></div>
+
+</div>
+</div>
+
+<div class="cta">
+<a href="mailto:magicmusicrecordz@gmail.com">FALAR COM A MAGIC MUSIC →</a>
+</div>
+
+<footer>© 2026 MAGIC MUSIC • Luanda - Angola</footer>
+
 </body>
 </html>
