@@ -4,20 +4,23 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>MAGIC MUSIC - Luanda</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:Arial,sans-serif;background:#0b0014;color:white;overflow-x:hidden}
+body{font-family:'Poppins',sans-serif;background:#0b0014;color:white;overflow-x:hidden}
 #welcome{position:fixed;inset:0;z-index:999;background:#1a0033;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px}
-#welcome h1{font-size:55px;line-height:1.1;color:#FFD700}
+#welcome small{letter-spacing:5px;color:#FFD700;font-weight:700}
+#welcome h1{font-family:'Bebas Neue',sans-serif;font-size:75px;line-height:.9;background:linear-gradient(90deg,#FFD700,#FF2E9A,#A855F7);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+#welcome p{margin-top:15px;opacity:.8}
 .hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;background:linear-gradient(rgba(0,0,0,.4),rgba(0,0,0,.7)),url('Fundo.jpg');background-size:cover;background-position:center;overflow:hidden}
-.logotipo{width:280px;max-width:85%;height:auto;display:block;margin:0 auto;mix-blend-mode:screen}
-h1.main{font-size:50px;color:#FF2E9A;margin-top:10px;letter-spacing:2px}
+.logotipo{width:380px;max-width:92%;height:auto;display:block;margin:0 auto;mix-blend-mode:screen}
+h1.main{font-family:'Bebas Neue',Impact,sans-serif;font-size:88px;line-height:.85;letter-spacing:3px;margin-top:5px;background:linear-gradient(90deg,#FFD700,#FF2E9A,#A855F7);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
 .bio-section{padding:40px 20px;max-width:850px;margin:0 auto;text-align:center}
-.bio-section h2{font-size:45px;color:#FFD700}
+.bio-section h2{font-family:'Bebas Neue',sans-serif;font-size:48px;color:#FFD700;letter-spacing:2px}
 .bio-box{background:#1a0b2e;border:1px solid rgba(255,215,0,.35);border-radius:22px;padding:22px;text-align:left;line-height:1.7;font-size:16px;margin-top:20px}
 .bio-box b{color:#FFD700}
 .section{padding:10px 18px 40px;max-width:900px;margin:0 auto}
-.section h2{font-size:45px;text-align:center;color:#FFD700}
+.section h2{font-family:'Bebas Neue',sans-serif;font-size:48px;text-align:center;color:#FFD700}
 .section p.sub{text-align:center;opacity:.8;margin-bottom:25px}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 .card{border-radius:20px;overflow:hidden;background:#1a0b2e}
@@ -28,12 +31,12 @@ h1.main{font-size:50px;color:#FF2E9A;margin-top:10px;letter-spacing:2px}
 .cta{text-align:center;padding:10px 20px 50px}
 .cta a{display:inline-block;background:#FFD700;color:black;padding:15px 30px;border-radius:50px;font-weight:800;text-decoration:none}
 footer{text-align:center;padding:20px;opacity:.6;font-size:13px}
-@media(max-width:500px){.grid{grid-template-columns:1fr}.logotipo{width:240px}}
+@media(max-width:500px){.grid{grid-template-columns:1fr}.logotipo{width:320px}h1.main{font-size:72px}#welcome h1{font-size:60px}}
 </style>
 </head>
 <body>
-<div id="welcome"><small>BEM-VINDO</small><h1>Bem-vindo a<br>Magic Music</h1><p>A magia esta a comecar...</p></div>
-<div class="hero"><div><img src="Logo.jpg" class="logotipo" alt="Magic Music"><h1 class="main">MAGIC MUSIC</h1></div></div>
+<div id="welcome"><small>✨ BEM-VINDO ✨</small><h1>Bem-vindo a<br>Magic Music</h1><p>A magia esta a comecar...</p></div>
+<div class="hero"><div><img src="Logo.jpg" class="logotipo" alt="Magic Music"><h1 class="main">MAGIC<br>MUSIC</h1></div></div>
 <div class="bio-section"><h2>QUEM SOMOS</h2><div class="bio-box">Somos a <b>Magic Music</b>, uma empresa do ramo de artes e entretenimento, que possui uma produtora de gravaçao musical, atuando no ramo ha <b>mais de 10 anos</b>, e ja produzimos artistas conceituados no mercado Angolano e Africano.<br><br><b>Nossos Servicos:</b><br>🎤 Captação<br>🎚️ Produção, Mix e Master<br>🎭 Direcção Artística<br>🚀 Expansão da Musica nas plataformas digitais<br>🎨 Organização e identidade visual artística<br>📻 Spot publicitário e Jingle<br><br>Oferecemos <b>qualidade, eficiência e dinamismo</b> em nossos serviços.</div></div>
 <div class="section"><h2>NOSSOS SERVIÇOS</h2><p class="sub">Tudo o que o teu talento precisa, num só lugar.</p><div class="grid">
 <div class="card"><img src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?q=80&w=800&auto=format&fit=crop"><div><h3>Captação</h3><p>Grava a tua voz com qualidade profissional.</p></div></div>
