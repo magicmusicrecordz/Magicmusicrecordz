@@ -11,40 +11,53 @@ body{font-family:'Poppins',sans-serif;background:#0b0014;color:white;overflow-x:
 #welcome{position:fixed;inset:0;z-index:999;background:#1a0033;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px}
 #welcome small{letter-spacing:5px;color:#FFD700;font-weight:700}
 #welcome h1{font-family:'Bebas Neue',sans-serif;font-size:75px;line-height:.9;background:linear-gradient(90deg,#FFD700,#FF2E9A,#A855F7);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
-#welcome p{margin-top:15px;opacity:.8}
-.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;background:linear-gradient(rgba(0,0,0,.4),rgba(0,0,0,.7)),url('Fundo.jpg');background-size:cover;background-position:center;overflow:hidden}
-.logotipo{width:380px;max-width:92%;height:auto;display:block;margin:0 auto;mix-blend-mode:screen}
-h1.main{font-family:'Bebas Neue',Impact,sans-serif;font-size:88px;line-height:.85;letter-spacing:3px;margin-top:5px;background:linear-gradient(90deg,#FFD700,#FF2E9A,#A855F7);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;background:linear-gradient(rgba(0,0,0,.4),rgba(0,0,0,.7)),url('Fundo.jpg');background-size:cover;background-position:center}
+.logotipo{width:380px;max-width:92%;display:block;margin:0 auto;mix-blend-mode:screen}
+h1.main{font-family:'Bebas Neue',sans-serif;font-size:88px;line-height:.85;letter-spacing:3px;background:linear-gradient(90deg,#FFD700,#FF2E9A,#A855F7);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
 .bio-section{padding:40px 20px;max-width:850px;margin:0 auto;text-align:center}
-.bio-section h2{font-family:'Bebas Neue',sans-serif;font-size:48px;color:#FFD700;letter-spacing:2px}
-.bio-box{background:#1a0b2e;border:1px solid rgba(255,215,0,.35);border-radius:22px;padding:22px;text-align:left;line-height:1.7;font-size:16px;margin-top:20px}
+.bio-section h2{font-family:'Bebas Neue',sans-serif;font-size:48px;color:#FFD700}
+.bio-box{background:#1a0b2e;border:1px solid rgba(255,215,0,.35);border-radius:22px;padding:22px;text-align:left;line-height:1.7;margin-top:20px}
 .bio-box b{color:#FFD700}
 .section{padding:10px 18px 40px;max-width:900px;margin:0 auto}
 .section h2{font-family:'Bebas Neue',sans-serif;font-size:48px;text-align:center;color:#FFD700}
 .section p.sub{text-align:center;opacity:.8;margin-bottom:25px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.card{border-radius:20px;overflow:hidden;background:#1a0b2e}
-.card img{width:100%;height:150px;object-fit:cover;display:block}
-.card div{padding:14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.card{border-radius:20px;overflow:hidden;background:#1a0b2e;border:1px solid rgba(255,255,255,.1)}
+.card div.info{padding:14px}
 .card h3{font-size:18px;color:#FFD700}
 .card p{font-size:13px;opacity:.85;margin-top:4px}
+.carrossel{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.carrossel::-webkit-scrollbar{display:none}
+.carrossel img{width:100%;min-width:100%;height:180px;object-fit:cover;scroll-snap-align:start}
+.pontos{display:flex;justify-content:center;gap:6px;padding:10px 0 0}
+.pontos span{width:7px;height:7px;background:#FFD700;border-radius:50%;opacity:.5}
+.pontos span:first-child{opacity:1}
+.arrastar{text-align:center;font-size:11px;opacity:.6;padding:4px 0 10px}
 .cta{text-align:center;padding:10px 20px 50px}
 .cta a{display:inline-block;background:#FFD700;color:black;padding:15px 30px;border-radius:50px;font-weight:800;text-decoration:none}
 footer{text-align:center;padding:20px;opacity:.6;font-size:13px}
-@media(max-width:500px){.grid{grid-template-columns:1fr}.logotipo{width:320px}h1.main{font-size:72px}#welcome h1{font-size:60px}}
+@media(max-width:500px){.grid{grid-template-columns:1fr}.logotipo{width:320px}h1.main{font-size:72px}.carrossel img{height:200px}}
 </style>
 </head>
 <body>
-<div id="welcome"><small>✨ BEM-VINDO ✨</small><h1>Bem-vindo a<br>Magic Music</h1><p>A magia esta a comecar...</p></div>
+<div id="welcome"><small>✨ BEM-VINDO ✨</small><h1>Bem-vindo a<br>Magic Music</h1></div>
 <div class="hero"><div><img src="Logo.jpg" class="logotipo" alt="Magic Music"><h1 class="main">MAGIC<br>MUSIC</h1></div></div>
 <div class="bio-section"><h2>QUEM SOMOS</h2><div class="bio-box">Somos a <b>Magic Music</b>, uma empresa do ramo de artes e entretenimento, que possui uma produtora de gravaçao musical, atuando no ramo ha <b>mais de 10 anos</b>, e ja produzimos artistas conceituados no mercado Angolano e Africano.<br><br><b>Nossos Servicos:</b><br>🎤 Captação<br>🎚️ Produção, Mix e Master<br>🎭 Direcção Artística<br>🚀 Expansão da Musica nas plataformas digitais<br>🎨 Organização e identidade visual artística<br>📻 Spot publicitário e Jingle<br><br>Oferecemos <b>qualidade, eficiência e dinamismo</b> em nossos serviços.</div></div>
-<div class="section"><h2>NOSSOS SERVIÇOS</h2><p class="sub">Tudo o que o teu talento precisa, num só lugar.</p><div class="grid">
-<div class="card"><img src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?q=80&w=800&auto=format&fit=crop"><div><h3>Captação</h3><p>Grava a tua voz com qualidade profissional.</p></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?q=80&w=800&auto=format&fit=crop"><div><h3>Produção, Mix e Master</h3><p>A tua musica pronta para Spotify e radio.</p></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?q=80&w=800&auto=format&fit=crop"><div><h3>Direcção Artística</h3><p>Construimos a tua imagem de artista.</p></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=800&auto=format&fit=crop"><div><h3>Expansão Digital</h3><p>Spotify, Apple Music, YouTube, Deezer e TikTok.</p></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?q=80&w=800&auto=format&fit=crop"><div><h3>Identidade Visual</h3><p>Capas e visual que chamam atenção.</p></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1520523839897-bd0b52f945a0?q=80&w=800&auto=format&fit=crop"><div><h3>Spot & Jingle</h3><p>Publicidade e jingles que ficam na cabeça.</p></div></div>
+
+<div class="section"><h2>NOSSOS SERVIÇOS</h2><p class="sub">Passa o dedo para o lado 👉 para ver as 5 fotos de cada serviço</p><div class="grid">
+
+<div class="card"><div class="carrossel"><img src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?q=80&w=800&auto=format&fit=crop"><img src="https://images.unsplash.com/photo-1520523839897-bd0b52f945a0?q=80&w=800&auto=format&fit=crop"><img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?q=80&w=800&auto=format&fit=crop"><img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?q=80&w=800&auto=format&fit=crop"><img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=800&auto=format&fit=crop"></div><div class="pontos"><span></span><span></span><span></span><span></span><span></span></div><div class="arrastar">👉 Passa o dedo para ver as 5 fotos</div><div class="info"><h3>🎤 Captação</h3><p>Grava a tua voz com qualidade profissional.</p></div></div>
+
+<div class="card"><div class="carrossel"><img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?q=80&w=800&auto=format&fit=crop"><img src="https://images.unsplash.com/photo-1571330735066-03aaa9429d89?q=80&w=800&auto=format&fit=crop"><img src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?q=80&w=800&auto=format&fit=crop"><img src="https://images.unsplash.com/photo-1520523839897-bd0b52f945a0?q=80&w=800&auto=format&fit=crop"><img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?q=80&w=800&auto=format&fit=crop"></div><div class="pontos"><span></span><span></span><span></span><span></span><span></span></div><div class="arrastar">👉 Passa o dedo para ver as 5 fotos</div><div class="info"><h3>🎚️ Produção, Mix e Master</h3><p>A tua musica pronta para Spotify e radio.</p></div></div>
+
+<div class="card"><div class="carrossel"><img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?q=80&w=800&auto=format&fit=crop"><img src="https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?q=80&w=800&auto=format&fit=crop"><img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?q=80&w=800&auto=format&fit=crop"><img src="https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b?q=80&w=800&auto=format&fit=crop"><img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=800&auto=format&fit=crop"></div><div class="pontos"><span></span><span></span><span></span><span></span><span></span></div><div class="arrastar">👉 Passa o dedo para ver as 5 fotos</div><div class="info"><h3>🎭 Direcção Artística</h3><p>Construimos a tua imagem de artista.</p></div></div>
+
+<div class="card"><div class="carrossel"><img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=800&auto=format&fit=crop"><img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?q=80&w=800&auto=format&fit=crop"><img src="https://images.unsplash.com/photo-1611926653458-09294b3142bf?q=80&w=800&auto=format&fit=crop"><img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?q=80&w=800&auto=format&fit=crop"><img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?q=80&w=800&auto=format&fit=crop"></div><div class="pontos"><span></span><span></span><span></span><span></span><span></span></div><div class="arrastar">👉 Passa o dedo para ver as 5 fotos</div><div class="info"><h3>🚀 Expansão Digital</h3><p>Spotify, Apple Music, YouTube, Deezer e TikTok.</p></div></div>
+
+<div class="card"><div class="carrossel"><img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?q=80&w=800&auto=format&fit=crop"><img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?q=80&w=800&auto=format&fit=crop"><img src="https://images.unsplash.com/photo-1572044162444-ad60f128bdea?q=80&w=800&auto=format&fit=crop"><img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?q=80&w=800&auto=format&fit=crop"><img src="https://images.unsplash.com/photo-1541462608143-67571c6738dd?q=80&w=800&auto=format&fit=crop"></div><div class="pontos"><span></span><span></span><span></span><span></span><span></span></div><div class="arrastar">👉 Passa o dedo para ver as 5 fotos</div><div class="info"><h3>🎨 Identidade Visual</h3><p>Capas e visual que chamam atenção.</p></div></div>
+
+<div class="card"><div class="carrossel"><img src="https://images.unsplash.com/photo-1520523839897-bd0b52f945a0?q=80&w=800&auto=format&fit=crop"><img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?q=80&w=800&auto=format&fit=crop"><img src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?q=80&w=800&auto=format&fit=crop"><img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?q=80&w=800&auto=format&fit=crop"><img src="https://images.unsplash.com/photo-1485579149621-3123dd979885?q=80&w=800&auto=format&fit=crop"></div><div class="pontos"><span></span><span></span><span></span><span></span><span></span></div><div class="arrastar">👉 Passa o dedo para ver as 5 fotos</div><div class="info"><h3>📻 Spot & Jingle</h3><p>Publicidade e jingles que ficam na cabeça.</p></div></div>
+
 </div></div>
 <div class="cta"><a href="mailto:magicmusicrecordz@gmail.com">FALAR COM A MAGIC MUSIC →</a></div>
 <footer>© 2026 MAGIC MUSIC • Luanda - Angola</footer>
