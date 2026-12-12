@@ -8,11 +8,11 @@
 * { margin:0; padding:0; box-sizing:border-box; font-family: Arial, sans-serif; }
 body { background:#000; color:#fff; }
 .hero { min-height:100svh; background: url('Fundo.jpg') center/cover no-repeat; position:relative; display:flex; flex-direction:column; }
-.hero::before { content:""; position:absolute; inset:0; background: rgba(0,0,0,0.88); z-index:1; }
+.hero::before { content:""; position:absolute; inset:0; background: linear-gradient(to bottom, rgba(0,0,0,0.35), rgba(0,0,0,0.25) 40%, rgba(0,0,0,0.55)); z-index:1; }
 .hero > * { position:relative; z-index:2; }
 header { display:flex; align-items:center; gap:10px; padding:18px 20px; }
 header img { width:52px; height:52px; object-fit:contain; background:#fff; border-radius:10px; padding:3px; }
-header .top-title { font-size:14px; font-weight:900; letter-spacing:3px; color:#fff; line-height:1.2; }
+header .top-title { font-size:14px; font-weight:900; letter-spacing:3px; color:#fff; line-height:1.2; text-shadow:0 2px 10px #000; }
 header .top-title span { display:block; font-size:10px; letter-spacing:4px; opacity:0.9; }
 .content { flex:1; display:flex; flex-direction:column; justify-content:center; padding:20px; }
 .text-box { background:#0a0a0a; border-left:4px solid #ff2e9a; border-radius:16px; padding:24px 20px; }
@@ -26,8 +26,6 @@ header .top-title span { display:block; font-size:10px; letter-spacing:4px; opac
 .quem-somos .bio { font-size:16px; line-height:1.6; color:#e8e8e8; }
 .quem-somos .bio b { color:#fff; }
 .final { margin:20px 0 6px; font-size:16px; line-height:1.6; font-weight:700; border-left:4px solid #ff7a3d; padding-left:12px; }
-
-/* SERVIÇOS COM GALERIA */
 .servicos { background:#000; padding:30px 0 10px; }
 .servicos-head { padding:0 20px; }
 .servicos-head h2 { font-size:36px; font-weight:900; line-height:1; }
@@ -42,7 +40,6 @@ header .top-title span { display:block; font-size:10px; letter-spacing:4px; opac
 .galeria::-webkit-scrollbar { display:none; }
 .galeria img { width:250px; height:170px; object-fit:cover; border-radius:16px; scroll-snap-align:start; flex-shrink:0; border:1px solid #333; }
 .swipe { padding:0 20px; font-size:12px; color:#ff2e9a; font-weight:700; }
-
 .buttons { display:flex; gap:12px; padding:22px 20px 32px; flex-wrap:wrap; background:#0a0a0a; }
 .btn { padding:14px 22px; border-radius:30px; font-weight:800; text-decoration:none; font-size:15px; }
 .btn-pink { background: linear-gradient(90deg,#ff7a3d,#ff2e9a); color:#fff; }
@@ -62,103 +59,21 @@ header .top-title span { display:block; font-size:10px; letter-spacing:4px; opac
     </div>
   </div>
 </section>
-
 <section class="quem-somos">
   <div class="label">QUEM SOMOS</div>
   <h2>Mais que música.<br><span>Somos MAGIA.</span></h2>
   <p class="bio">Somos a <b>Magic Music</b>, uma empresa do ramo de artes e entretenimento, que possui uma produtora de gravação musical. Atuando no ramo há <b>mais de 10 anos</b>, e já produzimos artistas conceituados no mercado <b>Angolano e Africano</b>.</p>
   <div class="final">Oferecemos qualidade, eficiência e dinamismo em nossos serviços.</div>
 </section>
-
 <section class="servicos">
-  <div class="servicos-head">
-    <h2>NOSSOS<br><span>SERVIÇOS</span></h2>
-    <p>Passa o dedo para o lado 👉🏿 para ver cada serviço.</p>
-  </div>
-
-  <!-- 1 CAPTAÇÃO -->
-  <div class="servico-bloco">
-    <div class="servico-titulo"><div class="num">1</div><h3>Captação<small>Gravação de voz no estúdio</small></h3></div>
-    <div class="galeria">
-      <img src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?w=600&q=80" alt="Captação 1">
-      <img src="https://images.unsplash.com/photo-1520523839897-bd0b52f945a0?w=600&q=80" alt="Captação 2">
-      <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?w=600&q=80" alt="Captação 3">
-      <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=600&q=80" alt="Captação 4">
-      <img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?w=600&q=80" alt="Captação 5">
-    </div>
-    <div class="swipe">← Desliza para ver mais →</div>
-  </div>
-
-  <!-- 2 PRODUÇÃO MIX MASTER -->
-  <div class="servico-bloco">
-    <div class="servico-titulo"><div class="num">2</div><h3>Produção, Mix e Master<small>Beat, mistura e masterização</small></h3></div>
-    <div class="galeria">
-      <img src="https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?w=600&q=80" alt="Mix 1">
-      <img src="https://images.unsplash.com/photo-1571330735066-03aaa9429d89?w=600&q=80" alt="Mix 2">
-      <img src="https://images.unsplash.com/photo-1520170350707-b2da59970118?w=600&q=80" alt="Mix 3">
-      <img src="https://images.unsplash.com/photo-1558584673-c834fb1ccb00?w=600&q=80" alt="Mix 4">
-      <img src="https://images.unsplash.com/photo-1619983081563-430f63602796?w=600&q=80" alt="Mix 5">
-    </div>
-    <div class="swipe">← Desliza para ver mais →</div>
-  </div>
-
-  <!-- 3 DIREÇÃO ARTÍSTICA -->
-  <div class="servico-bloco">
-    <div class="servico-titulo"><div class="num">3</div><h3>Direção Artística<small>Notas musicais, imagem e carreira</small></h3></div>
-    <div class="galeria">
-      <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=600&q=80" alt="Direção 1">
-      <img src="https://images.unsplash.com/photo-1507838153414-b4b713384a76?w=600&q=80" alt="Direção 2">
-      <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=600&q=80" alt="Direção 3">
-      <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=600&q=80" alt="Direção 4">
-      <img src="https://images.unsplash.com/photo-1465847899084-d164df4dedc6?w=600&q=80" alt="Direção 5">
-    </div>
-    <div class="swipe">← Desliza para ver mais →</div>
-  </div>
-
-  <!-- 4 EXPANSÃO DIGITAL -->
-  <div class="servico-bloco">
-    <div class="servico-titulo"><div class="num">4</div><h3>Expansão nas Plataformas Digitais<small>Spotify, YouTube, TikTok, streaming</small></h3></div>
-    <div class="galeria">
-      <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=600&q=80" alt="Digital 1">
-      <img src="https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?w=600&q=80" alt="Digital 2">
-      <img src="https://images.unsplash.com/photo-1611944212129-29977ae1398c?w=600&q=80" alt="Digital 3">
-      <img src="https://images.unsplash.com/photo-1611162618758-2a29a995354b?w=600&q=80" alt="Digital 4">
-      <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?w=600&q=80" alt="Digital 5">
-    </div>
-    <div class="swipe">← Desliza para ver mais →</div>
-  </div>
-
-  <!-- 5 IDENTIDADE VISUAL -->
-  <div class="servico-bloco">
-    <div class="servico-titulo"><div class="num">5</div><h3>Organização e Identidade Visual<small>Marca, capa, estilo do artista</small></h3></div>
-    <div class="galeria">
-      <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600&q=80" alt="Visual 1">
-      <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=600&q=80" alt="Visual 2">
-      <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?w=600&q=80" alt="Visual 3">
-      <img src="https://images.unsplash.com/photo-1572044162444-ad60f128bdea?w=600&q=80" alt="Visual 4">
-      <img src="https://images.unsplash.com/photo-1557682250-33bd709cbe85?w=600&q=80" alt="Visual 5">
-    </div>
-    <div class="swipe">← Desliza para ver mais →</div>
-  </div>
-
-  <!-- 6 SPOT E JINGLE -->
-  <div class="servico-bloco">
-    <div class="servico-titulo"><div class="num">6</div><h3>Spot Publicitário e Jingle<small>Publicidade para rádio e TV</small></h3></div>
-    <div class="galeria">
-      <img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?w=600&q=80" alt="Spot 1">
-      <img src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?w=600&q=80" alt="Spot 2">
-      <img src="https://images.unsplash.com/photo-1520523839897-bd0b52f945a0?w=600&q=80" alt="Spot 3">
-      <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?w=600&q=80" alt="Spot 4">
-      <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=600&q=80" alt="Spot 5">
-    </div>
-    <div class="swipe">← Desliza para ver mais →</div>
-  </div>
-
+  <div class="servicos-head"><h2>NOSSOS<br><span>SERVIÇOS</span></h2><p>Passa o dedo para o lado 👉🏿 para ver cada serviço.</p></div>
+  <div class="servico-bloco"><div class="servico-titulo"><div class="num">1</div><h3>Captação<small>Gravação de voz no estúdio</small></h3></div><div class="galeria"><img src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?w=600&q=80"><img src="https://images.unsplash.com/photo-1520523839897-bd0b52f945a0?w=600&q=80"><img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?w=600&q=80"><img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=600&q=80"><img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?w=600&q=80"></div><div class="swipe">← Desliza para ver mais →</div></div>
+  <div class="servico-bloco"><div class="servico-titulo"><div class="num">2</div><h3>Produção, Mix e Master<small>Beat, mistura e masterização</small></h3></div><div class="galeria"><img src="https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?w=600&q=80"><img src="https://images.unsplash.com/photo-1571330735066-03aaa9429d89?w=600&q=80"><img src="https://images.unsplash.com/photo-1520170350707-bd0b52f945a0?w=600&q=80"><img src="https://images.unsplash.com/photo-1558584673-c834fb1ccb00?w=600&q=80"><img src="https://images.unsplash.com/photo-1619983081563-430f63602796?w=600&q=80"></div><div class="swipe">← Desliza para ver mais →</div></div>
+  <div class="servico-bloco"><div class="servico-titulo"><div class="num">3</div><h3>Direção Artística<small>Notas musicais, imagem e carreira</small></h3></div><div class="galeria"><img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=600&q=80"><img src="https://images.unsplash.com/photo-1507838153414-b4b713384a76?w=600&q=80"><img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=600&q=80"><img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=600&q=80"><img src="https://images.unsplash.com/photo-1465847899084-d164df4dedc6?w=600&q=80"></div><div class="swipe">← Desliza para ver mais →</div></div>
+  <div class="servico-bloco"><div class="servico-titulo"><div class="num">4</div><h3>Expansão nas Plataformas Digitais<small>Spotify, YouTube, TikTok, streaming</small></h3></div><div class="galeria"><img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=600&q=80"><img src="https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?w=600&q=80"><img src="https://images.unsplash.com/photo-1611944212129-29977ae1398c?w=600&q=80"><img src="https://images.unsplash.com/photo-1611162618758-2a29a995354b?w=600&q=80"><img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?w=600&q=80"></div><div class="swipe">← Desliza para ver mais →</div></div>
+  <div class="servico-bloco"><div class="servico-titulo"><div class="num">5</div><h3>Organização e Identidade Visual<small>Marca, capa, estilo do artista</small></h3></div><div class="galeria"><img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600&q=80"><img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=600&q=80"><img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?w=600&q=80"><img src="https://images.unsplash.com/photo-1572044162444-ad60f128bdea?w=600&q=80"><img src="https://images.unsplash.com/photo-1557682250-33bd709cbe85?w=600&q=80"></div><div class="swipe">← Desliza para ver mais →</div></div>
+  <div class="servico-bloco"><div class="servico-titulo"><div class="num">6</div><h3>Spot Publicitário e Jingle<small>Publicidade para rádio e TV</small></h3></div><div class="galeria"><img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?w=600&q=80"><img src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?w=600&q=80"><img src="https://images.unsplash.com/photo-1520523839897-bd0b52f945a0?w=600&q=80"><img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?w=600&q=80"><img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=600&q=80"></div><div class="swipe">← Desliza para ver mais →</div></div>
 </section>
-
-<div class="buttons">
-  <a class="btn btn-pink" href="#">▶ Ouvir agora</a>
-  <a class="btn btn-outline" href="#">Conhecer artistas ↗</a>
-</div>
+<div class="buttons"><a class="btn btn-pink" href="#">▶ Ouvir agora</a><a class="btn btn-outline" href="#">Conhecer artistas ↗</a></div>
 </body>
 </html>
