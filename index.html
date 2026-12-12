@@ -13,50 +13,36 @@ body { background:#000; color:#fff; }
   position:relative;
   display:flex; flex-direction:column;
 }
-.hero::before {
-  content:""; position:absolute; inset:0;
-  background: rgba(0,0,0,0.88);
-  z-index:1;
-}
+.hero::before { content:""; position:absolute; inset:0; background: rgba(0,0,0,0.88); z-index:1; }
 .hero > * { position:relative; z-index:2; }
-header {
-  display:flex; align-items:center; gap:10px;
-  padding:18px 20px;
-}
-header img {
-  width:52px; height:52px; object-fit:contain;
-  background:#fff; border-radius:10px; padding:3px;
-}
-header .top-title {
-  font-size:14px; font-weight:900; letter-spacing:3px;
-  color:#fff; text-shadow: 0 2px 10px rgba(0,0,0,0.9);
-  line-height:1.2;
-}
-header .top-title span { display:block; font-size:10px; letter-spacing:4px; color:#fff; opacity:0.9; }
-.content {
-  flex:1; display:flex; flex-direction:column;
-  justify-content:center; padding:20px;
-}
-.text-box {
-  background:#0a0a0a;
-  border-left:4px solid #ff2e9a;
-  border-radius:16px;
-  padding:24px 20px;
-}
-.content h1 {
-  font-size:46px; line-height:1.05; font-weight:900;
-  color:#fff;
-}
+header { display:flex; align-items:center; gap:10px; padding:18px 20px; }
+header img { width:52px; height:52px; object-fit:contain; background:#fff; border-radius:10px; padding:3px; }
+header .top-title { font-size:14px; font-weight:900; letter-spacing:3px; color:#fff; line-height:1.2; }
+header .top-title span { display:block; font-size:10px; letter-spacing:4px; opacity:0.9; }
+.content { flex:1; display:flex; flex-direction:column; justify-content:center; padding:20px; }
+.text-box { background:#0a0a0a; border-left:4px solid #ff2e9a; border-radius:16px; padding:24px 20px; }
+.content h1 { font-size:46px; line-height:1.05; font-weight:900; color:#fff; }
 .content h1 span { color:#ff2e9a; }
-.content p {
-  margin-top:16px; font-size:16px; line-height:1.5;
-  color:#fff;
+.content p { margin-top:16px; font-size:16px; line-height:1.5; color:#fff; }
+
+/* QUEM SOMOS */
+.quem-somos { background:#0a0a0a; padding:32px 20px 10px; }
+.quem-somos .label { font-size:12px; letter-spacing:4px; color:#ff2e9a; font-weight:900; }
+.quem-somos h2 { font-size:38px; font-weight:900; margin:8px 0 16px; line-height:1; }
+.quem-somos h2 span { color:#ff2e9a; }
+.quem-somos .bio { font-size:16px; line-height:1.6; color:#e8e8e8; }
+.quem-somos .bio b { color:#fff; }
+.servicos-titulo { margin:24px 0 12px; font-size:18px; font-weight:900; }
+.servico {
+  background:#171717; border:1px solid #2a2a2a; border-radius:14px;
+  padding:14px 16px; margin-bottom:10px; font-size:15px; font-weight:700;
+  display:flex; gap:10px; align-items:center;
 }
-.buttons { display:flex; gap:12px; padding:20px 20px 28px; flex-wrap:wrap; }
-.btn {
-  padding:14px 22px; border-radius:30px; font-weight:800;
-  text-decoration:none; font-size:15px;
-}
+.servico i { color:#ff2e9a; font-style:normal; }
+.final { margin:20px 0 6px; font-size:16px; line-height:1.6; color:#fff; font-weight:700; border-left:4px solid #ff7a3d; padding-left:12px; }
+
+.buttons { display:flex; gap:12px; padding:22px 20px 32px; flex-wrap:wrap; background:#0a0a0a; }
+.btn { padding:14px 22px; border-radius:30px; font-weight:800; text-decoration:none; font-size:15px; }
 .btn-pink { background: linear-gradient(90deg,#ff7a3d,#ff2e9a); color:#fff; }
 .btn-outline { border:1.5px solid #ff5ea8; color:#fff; background: rgba(0,0,0,0.3); }
 </style>
@@ -73,10 +59,27 @@ header .top-title span { display:block; font-size:10px; letter-spacing:4px; colo
       <p>Onde nascem estrelas. Onde se faz história. Magic Music Recordz.</p>
     </div>
   </div>
-  <div class="buttons">
-    <a class="btn btn-pink" href="#">▶ Ouvir agora</a>
-    <a class="btn btn-outline" href="#">Conhecer artistas ↗</a>
-  </div>
 </section>
+
+<section class="quem-somos">
+  <div class="label">QUEM SOMOS</div>
+  <h2>Mais que música.<br><span>Somos MAGIA.</span></h2>
+  <p class="bio">Somos a <b>Magic Music</b>, uma empresa do ramo de artes e entretenimento, que possui uma produtora de gravação musical. Atuando no ramo há <b>mais de 10 anos</b>, e já produzimos artistas conceituados no mercado <b>Angolano e Africano</b>.</p>
+
+  <div class="servicos-titulo">Nossos serviços:</div>
+  <div class="servico"><i>✓</i> Captação</div>
+  <div class="servico"><i>✓</i> Produção, Mix e Master</div>
+  <div class="servico"><i>✓</i> Direção Artística</div>
+  <div class="servico"><i>✓</i> Expansão da Música nas plataformas digitais</div>
+  <div class="servico"><i>✓</i> Organização e identidade visual artística</div>
+  <div class="servico"><i>✓</i> Spot publicitário e Jingle</div>
+
+  <div class="final">Oferecemos qualidade, eficiência e dinamismo em nossos serviços.</div>
+</section>
+
+<div class="buttons">
+  <a class="btn btn-pink" href="#">▶ Ouvir agora</a>
+  <a class="btn btn-outline" href="#">Conhecer artistas ↗</a>
+</div>
 </body>
 </html>
