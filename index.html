@@ -7,21 +7,14 @@
 <style>
 * { margin:0; padding:0; box-sizing:border-box; font-family: Arial, sans-serif; }
 body { background:#000; color:#fff; }
-.hero { min-height:100svh; background: #000 url('Studio.jpg') center/cover no-repeat; position:relative; display:flex; flex-direction:column; }
-.hero::before { content:""; position:absolute; inset:0; background: linear-gradient(to bottom, rgba(0,0,0,0.45), rgba(0,0,0,0.15) 40%, rgba(0,0,0,0.65)); z-index:1; }
-.hero > * { position:relative; z-index:2; }
-header { display:flex; align-items:center; gap:10px; padding:18px 20px; }
-header img { width:52px; height:52px; object-fit:contain; background:#fff; border-radius:10px; padding:3px; }
-header .top-title { font-size:14px; font-weight:900; letter-spacing:3px; color:#fff; line-height:1.2; text-shadow:0 2px 12px #000; }
-header .top-title span { display:block; font-size:10px; letter-spacing:4px; opacity:0.9; }
-.content { flex:1; display:flex; flex-direction:column; justify-content:center; padding:20px; }
-.content h1 { font-size:48px; line-height:1.05; font-weight:900; color:#fff; text-shadow:0 4px 20px #000, 0 2px 8px #000; }
-.content h1 span { color:#ff2e9a; }
-.content p { margin-top:16px; font-size:17px; line-height:1.5; color:#fff; text-shadow:0 2px 10px #000; max-width:420px; font-weight:600; }
-.hero-btns { display:flex; gap:12px; padding:0 20px 28px; flex-wrap:wrap; }
-.btn { padding:14px 22px; border-radius:30px; font-weight:800; text-decoration:none; font-size:15px; box-shadow:0 4px 15px rgba(0,0,0,0.5); }
-.btn-pink { background: linear-gradient(90deg,#ff7a3d,#ff2e9a); color:#fff; }
-.btn-outline { border:1.5px solid #fff; color:#fff; background: rgba(0,0,0,0.35); }
+/* FUNDO INTEIRO */
+.hero { position:relative; width:100%; }
+.hero img.fundo { width:100%; height:auto; display:block; }
+/* LOGO NO CANTO, POR CIMA, SEM SAIR */
+.logo-topo { position:absolute; top:14px; left:14px; display:flex; align-items:center; gap:10px; z-index:10; }
+.logo-topo img { width:60px; height:60px; object-fit:contain; background:#fff; border-radius:14px; padding:4px; border:2px solid #fff; box-shadow:0 4px 15px rgba(0,0,0,0.7); }
+.logo-topo .txt { font-size:15px; font-weight:900; letter-spacing:3px; color:#fff; line-height:1.2; text-shadow:0 2px 10px #000; }
+.logo-topo .txt span { display:block; font-size:11px; letter-spacing:4px; }
 .quem-somos { background:#0a0a0a; padding:32px 20px 10px; }
 .quem-somos .label { font-size:12px; letter-spacing:4px; color:#ff2e9a; font-weight:900; }
 .quem-somos h2 { font-size:38px; font-weight:900; margin:8px 0 16px; line-height:1; }
@@ -44,29 +37,29 @@ header .top-title span { display:block; font-size:10px; letter-spacing:4px; opac
 .galeria img { width:250px; height:170px; object-fit:cover; border-radius:16px; scroll-snap-align:start; flex-shrink:0; border:1px solid #333; }
 .swipe { padding:0 20px; font-size:12px; color:#ff2e9a; font-weight:700; }
 .footer-btns { display:flex; gap:12px; padding:22px 20px 32px; flex-wrap:wrap; background:#0a0a0a; }
+.btn { padding:14px 22px; border-radius:30px; font-weight:800; text-decoration:none; font-size:15px; }
+.btn-pink { background: linear-gradient(90deg,#ff7a3d,#ff2e9a); color:#fff; }
+.btn-outline { border:1.5px solid #ff5ea8; color:#fff; }
 </style>
 </head>
 <body>
+
+<!-- FUNDO INTEIRO + LOGO NO CANTO -->
 <section class="hero">
-  <header>
-    <img src="Logo.jpg" alt="Magic Music">
-    <div class="top-title">MAGIC MUSIC<span>RECORDZ</span></div>
-  </header>
-  <div class="content">
-    <h1>Criamos artistas.<br>Construímos <span>LENDAS.</span></h1>
-    <p>Onde nascem estrelas. Onde se faz história. Magic Music Recordz.</p>
-  </div>
-  <div class="hero-btns">
-    <a class="btn btn-pink" href="#">▶ Ouvir agora</a>
-    <a class="btn btn-outline" href="#">Conhecer artistas ↗</a>
+  <img class="fundo" src="Fundo.jpg" alt="Magic Music Recordz">
+  <div class="logo-topo">
+    <img src="Logo.jpg" alt="Logo">
+    <div class="txt">MAGIC MUSIC<span>RECORDZ</span></div>
   </div>
 </section>
+
 <section class="quem-somos">
   <div class="label">QUEM SOMOS</div>
   <h2>Mais que música.<br><span>Somos MAGIA.</span></h2>
   <p class="bio">Somos a <b>Magic Music</b>, uma empresa do ramo de artes e entretenimento, que possui uma produtora de gravação musical. Atuando no ramo há <b>mais de 10 anos</b>, e já produzimos artistas conceituados no mercado <b>Angolano e Africano</b>.</p>
   <div class="final">Oferecemos qualidade, eficiência e dinamismo em nossos serviços.</div>
 </section>
+
 <section class="servicos">
   <div class="servicos-head"><h2>NOSSOS<br><span>SERVIÇOS</span></h2><p>Passa o dedo para o lado 👉🏿 para ver cada serviço.</p></div>
   <div class="servico-bloco"><div class="servico-titulo"><div class="num">1</div><h3>Captação<small>Gravação de voz no estúdio</small></h3></div><div class="galeria"><img src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?w=600&q=80"><img src="https://images.unsplash.com/photo-1520523839897-bd0b52f945a0?w=600&q=80"><img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?w=600&q=80"><img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=600&q=80"><img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?w=600&q=80"></div><div class="swipe">← Desliza para ver mais →</div></div>
